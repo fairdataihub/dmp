@@ -9245,9 +9245,9 @@ serialize-javascript@^6.0.1:
     randombytes "^2.1.0"
 
 seroval@^1.5.0:
-  version "1.5.0"
-  resolved "https://registry.yarnpkg.com/seroval/-/seroval-1.5.0.tgz#aba4cffbd0c4c8a4351358362acf40ee8d74d97b"
-  integrity sha512-OE4cvmJ1uSPrKorFIH9/w/Qwuvi/IMcGbv5RKgcJ/zjA/IohDLU6SVaxFN9FwajbP7nsX0dQqMDes1whk3y+yw==
+  version "1.9.4"
+  resolved "https://registry.yarnpkg.com/seroval/-/seroval-1.9.4.tgz#1f4502895621ce9a85de1d1086a309ffdb1ac1c0"
+  integrity sha512-BJkJTbVUlkbQhP5E2ItIL5Ud5wb3wpJTBC0u1SjD/Ga64rhd1pE5M3vUsf8MjNG+neFgJod0zYobrW815qOw4w==
 
 serve-placeholder@^2.0.2:
   version "2.0.2"
