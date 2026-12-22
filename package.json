@@ -28,7 +28,7 @@
     "date-fns": "^4.1.0",
     "marked": "^15.0.7",
     "nodemailer": "^6.10.0",
-    "sanitize-html": "^2.14.0"
+    "sanitize-html": "^2.18.2"
   },
   "devDependencies": {
     "@antfu/eslint-config": "^3.14.0",
