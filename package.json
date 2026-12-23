@@ -27,7 +27,7 @@
     "csv-parse": "^5.6.0",
     "date-fns": "^4.1.0",
     "marked": "^15.0.7",
-    "nodemailer": "^6.10.0",
+    "nodemailer": "^10.1.4",
     "sanitize-html": "^2.14.0"
   },
   "devDependencies": {
